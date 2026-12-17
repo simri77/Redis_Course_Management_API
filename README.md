@@ -181,5 +181,5 @@ Through this project, I practiced:
 
 ---
 
-**Author:** Simret
+**Author:** Simret  
 **Project:** Redis Course Management API
